@@ -1,0 +1,64 @@
+﻿@model NominaMVC.Models.Salary
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>Salary</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <!-- EMP_NO -->
+            <div class="form-group">
+                <label asp-for="emp_no" class="control-label"></label>
+                <select asp-for="emp_no"
+                        class="form-control"
+                        asp-items="@(ViewData["emp_no"] as SelectList)">
+                    <option value="">-- Seleccione empleado --</option>
+                </select>
+                <span asp-validation-for="emp_no" class="text-danger"></span>
+            </div>
+
+            <!-- SALARY -->
+            <div class="form-group">
+                <label asp-for="salary" class="control-label"></label>
+                <input asp-for="salary" class="form-control" />
+                <span asp-validation-for="salary" class="text-danger"></span>
+            </div>
+
+            <!-- FROM DATE -->
+            <div class="form-group">
+                <label asp-for="from_date" class="control-label"></label>
+                <input asp-for="from_date" type="date" class="form-control" />
+                <span asp-validation-for="from_date" class="text-danger"></span>
+            </div>
+
+            <!-- TO DATE -->
+            <div class="form-group">
+                <label asp-for="to_date" class="control-label"></label>
+                <input asp-for="to_date" type="date" class="form-control" />
+                <span asp-validation-for="to_date" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mt-3">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div class="mt-2">
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
