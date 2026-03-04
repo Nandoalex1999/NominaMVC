@@ -1,0 +1,392 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\views\\departments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\salary.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\views\\salaries\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\views\\salaries\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\salariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\salariescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\deptempscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\deptempscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\migrations\\20260303022530_fixemployeeidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\migrations\\20260303022530_fixemployeeidentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\deptemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\deptemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\migrations\\20260303011728_addactivotodepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\migrations\\20260303011728_addactivotodepartment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\logauditoriasalarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\logauditoriasalarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|c:\\users\\alext\\documents\\proyectos c#\\nominamvc\\nominamvc\\migrations\\20260303005122_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68221464-9E8F-0B08-87D9-F737EE7B0032}|NominaMVC\\NominaMVC.csproj|solutionrelative:nominamvc\\migrations\\20260303005122_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "NominaMVC\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "NominaMVC\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAwwCwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T00:48:16.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Departments\\Index.cshtml",
+              "RelativeDocumentMoniker": "NominaMVC\\Views\\Departments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Departments\\Index.cshtml",
+              "RelativeToolTip": "NominaMVC\\Views\\Departments\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:27:36.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowDQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:23:01.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:16:38.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "NominaMVC\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "NominaMVC\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T04:09:04.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SalariesController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\SalariesController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\SalariesController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\SalariesController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\SalariesController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAwwGUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:10:01.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Departments\\Create.cshtml",
+              "RelativeDocumentMoniker": "NominaMVC\\Views\\Departments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Departments\\Create.cshtml",
+              "RelativeToolTip": "NominaMVC\\Views\\Departments\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T01:29:37.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "NominaMVC\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:46:38.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "NominaMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\appsettings.json",
+              "RelativeToolTip": "NominaMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T00:47:11.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Salary.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Salary.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\Salary.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Salary.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\Salary.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:43:02.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\User.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\User.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:44:40.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Program.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Program.cs",
+              "RelativeToolTip": "NominaMVC\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:48:36.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Salaries\\Create.cshtml",
+              "RelativeDocumentMoniker": "NominaMVC\\Views\\Salaries\\Create.cshtml",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Views\\Salaries\\Create.cshtml",
+              "RelativeToolTip": "NominaMVC\\Views\\Salaries\\Create.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-03T02:19:45.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeptEmpsController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\DeptEmpsController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\DeptEmpsController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\DeptEmpsController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\DeptEmpsController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAwwKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:41:16.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260303022530_FixEmployeeIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303022530_FixEmployeeIdentity.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Migrations\\20260303022530_FixEmployeeIdentity.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303022530_FixEmployeeIdentity.cs",
+              "RelativeToolTip": "NominaMVC\\Migrations\\20260303022530_FixEmployeeIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:25:30.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeptEmp.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\DeptEmp.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\DeptEmp.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\DeptEmp.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\DeptEmp.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:41:46.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Employee.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\Employee.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:16:10.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAwwKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:21:23.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20260303011728_AddActivoToDepartment.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303011728_AddActivoToDepartment.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Migrations\\20260303011728_AddActivoToDepartment.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303011728_AddActivoToDepartment.cs",
+              "RelativeToolTip": "NominaMVC\\Migrations\\20260303011728_AddActivoToDepartment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:17:28.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LogAuditoriaSalarios.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\LogAuditoriaSalarios.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\LogAuditoriaSalarios.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\LogAuditoriaSalarios.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\LogAuditoriaSalarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:43:54.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Models\\Department.cs",
+              "RelativeToolTip": "NominaMVC\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:40:51.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "NominaMVC\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:03:56.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260303005122_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303005122_InitialCreate.cs",
+              "RelativeDocumentMoniker": "NominaMVC\\Migrations\\20260303005122_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\alext\\Documents\\Proyectos C#\\NominaMVC\\NominaMVC\\Migrations\\20260303005122_InitialCreate.cs",
+              "RelativeToolTip": "NominaMVC\\Migrations\\20260303005122_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:51:22.917Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
